@@ -25,14 +25,23 @@ Most good papers are written not to be completely read, but to allow a reader th
 **2.	Outline. **Spending at least a day or two on building an outline is key to writing a good paper. This can be hard and boring but can also save a lot of time.
 
 **The stages for the outline are:**
+
 a.	Divide the paper into sections. Sections are the most basic units and they should be well thought of. In papers that integrate two fields, the sections are often (1) intro (2) field 1, (3) field 2 (4) integration. In papers that describe a known phenomenon in a new domain the sections are often (1) intro (2) phenomenon in general (3) new context. 
+
 b.	Intro. Introduction should start in a way that attracts the reader, which is usually a story or an example. Try to come up with the opening during the outline stage. Following the opening, a few paragraphs should provide the reader a gist of the central argument of the paper and the sections of the paper. It should be thought of AFTER one understands that sections of the paper and the central argument and not before.
+
 c.	Paragraphs. The paragraph level is the most important level. Each paragraph should say one main thing and this should be said in the first or second sentence of the paragraph. When you build the outline try to think of that main message in each paragraph. If its helpful (it is to me) list all the references that you plan to use in this paragraph.
+
 d.	Ordering. It is very important to think why paragraphs are ordered in the way that they are. For each paragraph ask – why is it here. And make sure that the reader knows as well. 
 
-**3.	Write. **Once the outline is complete all you have left is to fill out the blanks. This may not be as easy as it sounds but it will surely be easier if you already have a well thought of outline. In an optimal case, you will get your mentor to comment on the outline and explain to them the general structure of the paper. 
-Here are a few more specific comments about writing (that were not mentioned in the outline stage): 
+**3.	Write. ** Once the outline is complete all you have left is to fill out the blanks. This may not be as easy as it sounds but it will surely be easier if you already have a well thought of outline. In an optimal case, you will get your mentor to comment on the outline and explain to them the general structure of the paper. 
+
+## Further notes: 
+
 a.	Paragraph. As mentioned, build your paragraphs in a way that will make it easy for the reader to skip it if its not important to them. This means that the general message of the paper should be given in the beginning. The end of the paragraph should naturally lead the reader to the next paragraph.
+
 b.	Transitions. The transition between paragraphs should be clear to the reader. If you are providing a list of mechanisms/explanations/consequences and every par is a different item on that list, make sure that the first paragraph prepares the reader for that list. Lists should be ordered in a thematic way, for example from older to later or from individual to collective. Try to avoid starting a paragraph with the word “another” or “next”. Papers are not laundry lists. 
+
 c.	Introductions of new ideas in the middle of the paper. Try to avoid as much as possible from introducing new thoughts and ideas in a middle of a paper, especially in empirical papers. For example, mentioning a moderator of the results in the third section of a paper is a mistake. The reader should be prepared for big changes and pivot points that are about to come, otherwise they get confused.
+
 d.	References. Use a reference software. Because it’s the 21 century.  
