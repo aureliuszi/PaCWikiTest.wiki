@@ -17,7 +17,7 @@ e.	Book chapters unless they are really important to you.
 
 Writing things that excites you is the best advice for good writing.
 
-**Writing Stages:**
+## Writing Stages:
 Most good papers are written not to be completely read, but to allow a reader the ability to clearly understand what the paper is about and the ability to choose what to skip while still keeping a general understanding of what is going on. In order for that to happen a good writer needs to provide a clear map of the goals and the structure of the paper right at the get go and to follow this structure throughout. This is not only true for the paper as a whole but for each paragraph. 
 
 **These are the stages required to write a good paper: **
